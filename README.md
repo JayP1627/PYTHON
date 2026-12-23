@@ -21,7 +21,7 @@ The main objective of this repository is to practice Python concepts through pra
 | 7 | [Multi-Utility Toolkit](MODULER_AND_PACKAGER.py) | Demonstrates built-in modules, custom modules, packages, and different utility operations. | Python |
 | 8 | [NumPy Analyzer](Numpy_Analyzer..ipynb) | Notebook for practicing NumPy operations and numerical data analysis. | Python, NumPy |
 | 9 | [Pandas and Visualization](PANDAS_AND_VISUALIZATION.ipynb) | Notebook for practicing data manipulation and data visualization. | Python, Pandas, Matplotlib, Seaborn |
-
+| 10 | [Global Happiness Analysis](global_happiness_analysis.py) | Analyzes the 2019 World Happiness dataset using statistical analysis, correlation, and data visualization. | Python, Pandas, NumPy, Matplotlib, Seaborn |
 ---
 
 ## 🛠️ Technologies & Concepts
